@@ -1,8 +1,8 @@
 # Yard Location Map (Excel + VBA)
 
-A visual yard-management tool built in Excel and VBA. It shows a bird's-eye map of a vehicle yard, with numbered stalls, lots, workshop bays and buildings, where each unit sits in its stall color-coded by build month. Buttons let you move units between stalls and lists, sync the map from a master data table, copy move requests, check inspection status, and print window labels.
+A bird's-eye view of an entire workflow on a single Excel sheet. The map shows a vehicle yard with numbered stalls, lots, workshop bays and buildings. Every unit sits in its stall, color-coded by build month, so anyone can see at a glance what is where, what is arriving, what is waiting for inspection and what has left.
 
-> **All data in this repository is fictional.** The customers, VINs, job numbers and yard layout are made up, and every link points to `example.com`. This is a portfolio version of a tool I designed, built and used daily in production.
+The data behind the map does not have to be typed in by hand. It can come straight from a business database, such as a **SharePoint list**, pulled into Excel with **Power Query**. Each time the data refreshes, a VBA sync turns the rows into the live map. Buttons then let you move units between stalls and lists, copy move requests, check inspection status, and print window labels.
 
 ![Yard map](yard-map-preview.png)
 
