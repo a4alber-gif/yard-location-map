@@ -1,0 +1,3 @@
+*.xlsm binary
+*.png binary
+*.bas text eol=crlf
